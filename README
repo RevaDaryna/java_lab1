@@ -39,3 +39,10 @@ V = N mod 3 = 13 mod 3 = **1** — фінансова система транз�
 ```
 
 HTML-звіт з результатами: `build/reports/tests/test/index.html`.
+
+## Що покривають тести
+
+- `DepositTest`, `WithdrawalTest`, `TransferTest` — створення коректних записів
+  та `IllegalArgumentException` при `null`, порожніх рядках і сумі ≤ 0;
+- `TransactionProcessorTest` — вивід для кожного типу транзакції (усі гілки switch)
+  та виняток при `null`.
