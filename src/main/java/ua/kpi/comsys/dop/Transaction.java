@@ -2,7 +2,7 @@ package ua.kpi.comsys.dop;
 
 /**
  * Базовий тип фінансової транзакції.
- * Deposit, Withdrawal та Transfer.
+ * Дозволені реалізації: Deposit, Withdrawal та Transfer.
  */
 public sealed interface Transaction permits Deposit, Withdrawal, Transfer {
 }

@@ -1,5 +1,9 @@
 package ua.kpi.comsys.dop;
 
+/**
+ * Обробник транзакцій.
+ * Формує текстовий опис транзакції залежно від її типу.
+ */
 public class TransactionProcessor {
 
     public String process(Transaction transaction) {
